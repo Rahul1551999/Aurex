@@ -1,0 +1,39 @@
+node_modules/
+.vite/
+.utility/
+utility-dist/
+out/
+coverage/
+.smoke-profile*/
+smoke*.log
+*.log
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+secrets/
+credentials/
+config/api_keys.json
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Runtime data and private assistant content
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+notes/
+conversations/
+
+# Generated verification artifacts
+*-verification.png
+
+# Local design references (not application assets)
+reference-*.png
+reference-widget.mp4

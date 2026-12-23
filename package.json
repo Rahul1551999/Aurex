@@ -1,0 +1,45 @@
+{
+  "name": "aurex-desktop",
+  "productName": "Aurex",
+  "version": "0.2.0",
+  "description": "Stage 2 local-first Windows desktop AI assistant with explicit validated tools",
+  "author": "Aurex Project",
+  "main": ".vite/build/main.cjs",
+  "private": true,
+  "scripts": {
+    "start": "electron-forge start",
+    "dev": "npm run start",
+    "package": "electron-forge package",
+    "make": "electron-forge make",
+    "package:win": "npm run make -- --platform=win32 --arch=x64",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "npm run typecheck && npm test"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.8",
+    "better-sqlite3": "^13.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electron-forge/cli": "^8.0.1",
+    "@electron-forge/maker-squirrel": "^8.0.1",
+    "@electron-forge/maker-zip": "^8.0.1",
+    "@electron-forge/plugin-auto-unpack-natives": "^8.0.1",
+    "@electron-forge/plugin-fuses": "^8.0.1",
+    "@electron-forge/plugin-vite": "^8.0.1",
+    "@electron/fuses": "^2.0.0",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^24.10.0",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@vitejs/plugin-react": "^5.1.1",
+    "electron": "^45.2.3",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.6",
+    "vitest": "^5.1.0"
+  }
+}
